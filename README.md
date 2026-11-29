@@ -56,7 +56,7 @@ I'm open to **AI engineering, software engineering and cloud roles**, and to wor
 
 If you're building something where the AI has to be right, not just impressive, I'd like to hear about it.
 
-📧 **[hemalatha280307@gmail.com](mailto:hemalatha280307@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/hemalatha-m07)** · 📄 **[Resume](https://hemalatha07.lovable.app/resume.pdf)**
+📧 **[hemalatha280307@gmail.com](mailto:hemalatha280307@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/hemalatha-m07)** · 📄 **[Resume](https://github.com/hemalatha-0307/Personal_Portfolio/blob/main/public/resume.pdf)**
 
 ---
 
