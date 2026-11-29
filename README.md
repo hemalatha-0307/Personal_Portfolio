@@ -32,6 +32,7 @@ This repo is the source of my portfolio. **The fastest way to see my work is the
 | 🎓 **Academics** | 9.4 CGPA, 2nd in department, B.Tech Information Technology, Rajalakshmi Engineering College |
 | ☁️ **Certifications** | 8+ across AWS and IBM: cloud, containers, migration and generative AI |
 
+
 ## 🚀 Featured Work
 
 | Project | What it does | Built with |
@@ -43,12 +44,14 @@ This repo is the source of my portfolio. **The fastest way to see my work is the
 | ☁️ **[Evershop deployment](https://github.com/hemalatha-0307/Evershop-deployment)** | One e-commerce server, rebuilt as a secure, self-healing AWS stack. | AWS · Auto Scaling · CloudFront · RDS |
 | 🎓 **[CommEdge](https://github.com/hemalatha-0307/CommEdge)** | Mentor–mentee platform with role-based dashboards for admins, mentors and mentees. | React · Flask |
 
+
 ## 🧠 What I Work On
 
 - 🤖 **AI systems:** RAG, agentic AI, knowledge graphs and semantic search (LangChain, LangGraph, Qdrant, Neo4j)
 - ☁️ **Cloud:** AWS-native architectures and infrastructure as code (Lambda, EC2, DynamoDB, IAM, Cognito, Terraform)
 - ⚙️ **Backend:** APIs and services in Node.js and FastAPI, with MySQL and PostgreSQL
 - 🔁 **Automation:** n8n workflows that connect GitHub, Terraform and AWS
+
 
 ## 💬 Let's Talk
 
@@ -58,7 +61,7 @@ If you're building something where the AI has to be right, not just impressive, 
 
 📧 **[hemalatha280307@gmail.com](mailto:hemalatha280307@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/hemalatha-m07)** · 📄 **[Resume](https://github.com/hemalatha-0307/Personal_Portfolio/blob/main/public/resume.pdf)**
 
----
+
 
 ## 🛠️ About This Site
 
@@ -68,6 +71,7 @@ A single-page portfolio built with React 19, TanStack Start and Tailwind CSS, wi
 - Achievements and certificates, each with a "View certificate" link
 - A downloadable resume
 - A contact form that opens your email app with the message ready to send
+
 
 ### Run it locally
 
@@ -79,6 +83,7 @@ npm run dev
 Then open the local link shown in the terminal. Use `npm run build` for a production build.
 
 > This repo is connected to Lovable, so changes pushed to `main` sync back to the Lovable editor.
+
 
 ### Project structure
 
